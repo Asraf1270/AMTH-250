@@ -1,0 +1,3 @@
+ It is hamiltonial circuit and total weight is =           19
+ Maximum hamilton circuit: abdeca
+ Minimum total weight =           19

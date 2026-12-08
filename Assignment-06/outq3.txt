@@ -1,0 +1,18 @@
+ Shortest path distance matrix
+       a   b   c   d   e   f   g   z
+ a     0   2   3   5   4   7   8   9
+ b     2   0   5   3   2   5   6   7
+ c     3   5   0   6   5   8   9  10
+ d     5   3   6   0   1   2   5   4
+ e     4   2   5   1   0   3   4   5
+ f     7   5   8   2   3   0   3   2
+ g     8   6   9   5   4   3   0   1
+ z     9   7  10   4   5   2   1   0
+ -------------------------------------------------
+ Answers to Specific Pairs:
+(a) Shortest distance between a and z =   9
+(b) Shortest distance between a and d =   5
+(c) Shortest distance between a and f =   7
+(d) Shortest distance between c and f =   8
+(e) Shortest distance between b and z =   7
+ -------------------------------------------------
